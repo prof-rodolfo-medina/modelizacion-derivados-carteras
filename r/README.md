@@ -29,6 +29,7 @@ Scripts de las sesiones (junto al cuaderno de Python de cada semana):
 | Clase 4 · Tema 5 | [`clase-04-movimiento-browniano-lognormal.R`](../sesiones/semana-04/clase-04-movimiento-browniano-lognormal.R) | [`.ipynb`](../sesiones/semana-04/clase-04-movimiento-browniano-lognormal.ipynb) |
 | Clase 5 · Temas 6 y 7 | [`clase-05-estimacion-lognormal-black-scholes.R`](../sesiones/semana-05/clase-05-estimacion-lognormal-black-scholes.R) | [`.ipynb`](../sesiones/semana-05/clase-05-estimacion-lognormal-black-scholes.ipynb) |
 | Clase 6 · Temas 8 y 9 | [`clase-06-carteras-minimo-riesgo-markowitz.R`](../sesiones/semana-06/clase-06-carteras-minimo-riesgo-markowitz.R) | [`.ipynb`](../sesiones/semana-06/clase-06-carteras-minimo-riesgo-markowitz.ipynb) |
+| Clase 7 · Tema 10 | [`clase-07-cartera-mixta-capm.R`](../sesiones/semana-07/clase-07-cartera-mixta-capm.R) | [`.ipynb`](../sesiones/semana-07/clase-07-cartera-mixta-capm.ipynb) |
 
 Las funciones de R tienen **el mismo nombre y los mismos argumentos** que en Python
 (`long_call(ST, K, C)`, `strategy(ST, legs)`, `one_period_price(S0, Su, Sd, K, r, tau, kind)`…),
@@ -98,6 +99,9 @@ Solo hace falta **R ≥ 4.2**; no se usa ningún paquete adicional (gráficos ba
 | Log-retornos de una tabla de precios | `np.log(P / P.shift(1)).dropna()` | `log(P[-1, ] / P[-nrow(P), ])` |
 | Primeras filas | `R.iloc[:252]` | `R[1:252, ]` |
 | Minimizar con cotas | `scipy.optimize.minimize(f, x0, bounds=[(0, 1)]*n)` | `optim(x0, f, method = "L-BFGS-B", lower = 0, upper = 1)` |
+| Recta de regresión (pendiente) | `np.polyfit(x, y, 1)[0]` | `coef(lm(y ~ x))[2]` |
+| Dibujar la recta ajustada | `ax.plot(x, a + b * x)` | `abline(lm(y ~ x))` |
+| Dos gráficas lado a lado | `fig, axs = plt.subplots(1, 2)` | `op <- par(mfrow = c(1, 2))`; al final `par(op)` |
 | Una columna | `df["S"]` | `df$S` |
 | Devolver varios valores | `return V, q` → `V, q = f()` | `list(V = V, q = q)` → `res$V`, `res$q` |
 | Cambiar solo algunos argumentos | `{**base, **cambios}` | `modifyList(base, list(...))` |

@@ -219,4 +219,29 @@ comprobar("betas de mercado_simulado.csv",
                 c(AK1 = 0.6171816537727894, AK2 = 1.0229345657325164,
                   AK3 = 1.3365651085950885, AK4 = -0.23000496417118416)))
 
+# --- Clase 7 (cuaderno §1–§3) ---------------------------------------------------
+t2 <- tangency_weights(m9, C9, 0.02); s2 <- portfolio_stats(t2, m9, C9)
+t3 <- tangency_weights(m9, C9, 0.03); s3 <- portfolio_stats(t3, m9, C9)
+comprobar("cartera del mercado con μ_rf = 0.02 (Ejercicio 1 del Tema 10)",
+          cerca(t2, c(0.035164078061639445, 0.9669126643640733, -0.0020767424257127905)) &&
+          cerca(s2$mu, 0.20289338507845012) && cerca(s2$sigma, 0.019569025544215433) &&
+          cerca(sharpe_ratio(t2, m9, C9, 0.02), 9.346065018169137))
+comprobar("cartera del mercado con μ_rf = 0.03 (Ejercicio 1 del Tema 10)",
+          cerca(t3, c(0.03568706862967919, 0.9659713173809197, -0.0016583860105988733)) &&
+          cerca(s3$mu, 0.20307119105978827) && cerca(s3$sigma, 0.019588600411164715) &&
+          cerca(sharpe_ratio(t3, m9, C9, 0.03), 8.835301523693579))
+comprobar("carteras mixtas con μ_rf = 0.01 (w_risky = 0.25 y 1.5, apalancada)",
+          cerca(unlist(mixed_portfolio(0.25, 0.01, st$mu, st$sigma)),
+                c(sigma = 0.004888111496215759, mu = 0.05818357701017078)) &&
+          cerca(unlist(mixed_portfolio(1.5, 0.01, st$mu, st$sigma)),
+                c(sigma = 0.029328668977294553, mu = 0.29910146206102467)))
+muMh <- mean(Rm$MERCADO) * 252
+comprobar("μ_M histórica y μ según la SML (μ_rf = 0.03)",
+          cerca(muMh, 0.10390426436397564) &&
+          cerca(unname(sapply(c("AK1", "AK2", "AK3", "AK4"),
+                              function(k) security_market_line(beta(Rm[[k]], Rm$MERCADO), muMh, 0.03))),
+                c(0.0756123561010199, 0.1055992265729445, 0.12877786112527723, 0.01300165232286606)))
+comprobar("pendiente de lm() = beta (AK3)",
+          cerca(unname(coef(lm(Rm$AK3 ~ Rm$MERCADO))[2]), 1.336565108595089))
+
 cat(sprintf("Pruebas de R: %d comprobaciones correctas.\n", n_ok))

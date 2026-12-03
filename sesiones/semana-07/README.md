@@ -4,6 +4,7 @@
 - **Temario:** Tema 10
 - **Sesión síncrona:** Clase 7 y resolución de la Actividad 2 (90 min) — **miércoles 16/12/2026**, 20:00 h (Ciudad de México)
 - **Cuaderno:** [`clase-07-cartera-mixta-capm.ipynb`](clase-07-cartera-mixta-capm.ipynb)
+- **Versión en R (apoyo):** [`clase-07-cartera-mixta-capm.R`](clase-07-cartera-mixta-capm.R) — mismas secciones que el cuaderno; las actividades se entregan en Python. Ver [ejemplos en R](../../r/README.md).
 
 > 📌 Actividad 2 cerrada el lunes 14/12 23:59
 
