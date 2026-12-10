@@ -15,6 +15,9 @@ dist/
 .ipynb_checkpoints/
 *-mis-notas.ipynb
 
+# Datos descargados de Yahoo (cada quien descarga los suyos)
+datos/yahoo_*.csv
+
 # Entregas de estudiantes (nunca subirlas)
 entregas/
 *.zip

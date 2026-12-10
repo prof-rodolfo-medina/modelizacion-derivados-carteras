@@ -114,6 +114,9 @@ python herramientas/descargar_ibex.py --lista
 python herramientas/descargar_ibex.py SAN.MC ITX.MC IBE.MC --inicio 2024-01-01
 ```
 
+Para otros mercados (BMV con sufijo `.MX`, índices como `^MXX`), y para elegir entre precio ajustado y
+precio observado, usa `herramientas/descargar_yahoo.py`. Detalles en la [guía de datos con Yahoo Finance](guia-datos-yahoo.md).
+
 ## 7. Problemas frecuentes
 
 | Síntoma | Solución |
