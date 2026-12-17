@@ -1,7 +1,7 @@
 # Datos de mercado con Yahoo Finance (`yfinance`)
 
-Guía complementaria de la **Sesión 7 (16/12/2026)**. Parte de un aporte publicado en el foro
-«Pregúntale a tu profesor» el 09/12/2026: un código breve para descargar cotizaciones históricas de la BMV.
+Guía complementaria de la **Sesión 7 (16/12/2026)**. Parte de un aporte de **Gerardo Adrián Álvarez del Castillo Sánchez** en el foro
+«Pregúntale a tu profesor» (09/12/2026): un código breve para descargar cotizaciones históricas de la BMV.
 Aquí se revisa ese código, se explica cada opción de `yf.download` y, sobre todo, **qué precio usar en cada
 tema del curso**.
 

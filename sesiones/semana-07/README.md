@@ -4,8 +4,9 @@
 - **Temario:** Tema 10
 - **Sesión síncrona:** Clase 7 y resolución de la Actividad 2 (90 min) — **miércoles 16/12/2026**, 20:00 h (Ciudad de México)
 - **Cuaderno:** [`clase-07-cartera-mixta-capm.ipynb`](clase-07-cartera-mixta-capm.ipynb)
+- **Presentación:** [`MCCMA-MVDCF.202603-sesion07.pdf`](MCCMA-MVDCF.202603-sesion07.pdf) — diapositivas de la sesión del 16/12/2026 (incluye la resolución de la Actividad 2)
 - **Versión en R (apoyo):** [`clase-07-cartera-mixta-capm.R`](clase-07-cartera-mixta-capm.R) — mismas secciones que el cuaderno; las actividades se entregan en Python. Ver [ejemplos en R](../../r/README.md).
-- **Complemento (datos reales):** [Guía de datos con Yahoo Finance](../../docs/guia-datos-yahoo.md) y [cuaderno de prueba de `yfinance`](../../herramientas/probar-yfinance.ipynb) — a partir de un aporte del foro; precio ajustado frente a precio observado y β frente al IPC.
+- **Complemento (datos reales):** [Guía de datos con Yahoo Finance](../../docs/guia-datos-yahoo.md) y [cuaderno de prueba de `yfinance`](../../herramientas/probar-yfinance.ipynb) — a partir de un aporte de Gerardo Adrián Álvarez del Castillo Sánchez en el foro; precio ajustado frente a precio observado y β frente al IPC.
 
 > 📌 Actividad 2 cerrada el lunes 14/12 23:59
 
